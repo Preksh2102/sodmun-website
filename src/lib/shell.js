@@ -57,7 +57,7 @@ function renderShell() {
     { label: 'Conference', description: 'Who we are and what you will debate.', bgColor: '#0d1611', textColor: '#e3f5ea',
       links: [{ label: 'About', href: 'about.html' }, { label: 'Secretariat', href: 'secretariat.html' }, { label: 'Committees', href: 'committees.html' }] },
     { label: 'Take part', description: 'Delegates, chairs, schools and partners.', bgColor: '#122119', textColor: '#e3f5ea',
-      links: [{ label: 'Register', href: 'applications.html' }, { label: 'Partners', href: 'partners.html' }, { label: 'Platform', href: SITE.platform }] },
+      links: [{ label: 'Register', href: 'applications.html' }, { label: 'Partners', href: 'partners.html' }, { label: 'Platform', href: 'platform.html' }] },
     { label: 'Contact', description: 'The Secretariat reads every message.', bgColor: '#183024', textColor: '#e3f5ea',
       links: [{ label: 'Contact page', href: 'contact.html' }, { label: 'Email', href: `mailto:${SITE.email}` }, { label: 'Instagram', href: SITE.instagram }] },
   ];
@@ -96,7 +96,7 @@ function renderShell() {
         </ul></div>
         <div><h4>Take part</h4><ul>
           <li><a href="applications.html">Register</a></li>
-          <li><a href="${SITE.platform}" target="_blank" rel="noopener">Platform</a></li>
+          <li><a href="platform.html">Platform</a></li>
           <li><a href="${SITE.backgroundGuides}" target="_blank" rel="noopener">Background guides</a></li>
           <li><a href="${SITE.delegateResources}" target="_blank" rel="noopener">Delegate resources</a></li>
         </ul></div>

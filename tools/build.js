@@ -74,6 +74,12 @@ const PAGES = [
     keywords: 'contact SODMUN, MUN Dubai contact, Model United Nations UAE enquiries',
   },
   {
+    file: 'platform.html', path: '/platform', page: 'platform', og: 'home', crumb: 'Platform',
+    title: 'The SODMUN Platform | Committee Chat, E-POI Chits & AI',
+    desc: 'How the SODMUN platform works: committee chat, E-POI chits, resolution uploads and the Soddy AI assistant. Watch the two-minute guide for delegates.',
+    keywords: 'SODMUN platform, MUN app, Model UN chat, MUN points of information, MUN resolution upload, MUN AI assistant',
+  },
+  {
     file: 'applications.html', path: '/applications', page: 'applications', og: 'applications', crumb: 'Applications',
     title: 'Register | SODMUN V Delegate Registration',
     desc: 'Delegate registration for SODMUN V is open. School delegation and admin registration are coming soon.',
