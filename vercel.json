@@ -32,11 +32,6 @@
       "permanent": false
     },
     {
-      "source": "/platform",
-      "destination": "/#platform",
-      "permanent": true
-    },
-    {
       "source": "/about-us",
       "destination": "/about",
       "permanent": true
