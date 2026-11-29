@@ -54,121 +54,153 @@ export const COMMITTEES = [
   {
     id: 'ga1', abbr: 'GA1', name: 'The First General Assembly', alt: 'Disarmament & International Security',
     type: 'traditional',
-    agendas: [], // SODMUN V agendas: coming soon
+    agendas: [
+      'Addressing and regulating ghost guns and the additive manufacturing of arms to prevent the proliferation of illicit arms to non-state actors',
+      'Assessing the legality, security implications and maritime jurisdictional frameworks surrounding the interdiction of unflagged and shadow-fleet tankers in international waters',
+    ],
     about: 'The First Committee deals with disarmament, global challenges and threats to peace that affect the international community, and seeks out solutions to the challenges in the international security regime. It considers all disarmament and international security matters within the scope of the Charter, the general principles of cooperation in the maintenance of international peace and security, and the principles governing disarmament and the regulation of armaments.',
   },
   {
     id: 'ga2', abbr: 'GA2', name: 'The Second General Assembly', alt: 'Economic & Financial',
     type: 'traditional',
-    agendas: [], // SODMUN V agendas: coming soon
+    agendas: [
+      'Combatting illicit financial flows (IFFs), with special emphasis on cross-border money laundering in developing economies',
+      'Mitigating the impact of corporate profit shifting and money laundering on national tax revenues',
+    ],
     about: 'The General Assembly Second Committee, also known as the Economic and Financial Committee, is one of the six main committees of the UN General Assembly, comprising all 193 Member States. It is primarily responsible for global economic growth, sustainable development, poverty eradication, macroeconomic policy and international trade.',
   },
   {
     id: 'ga3', abbr: 'GA3', name: 'The Third General Assembly', alt: 'Social, Humanitarian & Cultural',
     type: 'traditional', emblem: 'assets/brand/logo.png',
-    agendas: [], // SODMUN V agendas: coming soon
+    agendas: [
+      'Safeguarding indigenous identities against cultural erasure and the commercialisation of indigenous heritage',
+      'Eradicating forced labour, modern-day slavery and human exploitation in global supply chains',
+    ],
     about: 'The General Assembly Third Committee, known as SOCHUM, addresses social, humanitarian and cultural issues that affect people around the world. Its work spans human rights, the advancement of women, the protection of children, the treatment of refugees and the elimination of racism and discrimination.',
   },
   {
     id: 'unsc', abbr: 'UNSC', name: 'United Nations Security Council', alt: 'Peace & Security',
     type: 'traditional',
-    agendas: [], // SODMUN V agendas: coming soon
+    agendas: [
+      'Strengthening international mechanisms to protect essential civilian infrastructure and ensure humanitarian access in armed conflicts',
+      'Addressing state-sponsored cyber threats and safeguarding critical infrastructure in the interest of international peace and security',
+    ],
     about: 'The United Nations Security Council is a principal organ of the UN charged with maintaining international peace and security. Composed of 15 member states, including five permanent members with veto power, the council manages crises, deploys peacekeeping operations, and enforces decisions through economic sanctions, arms embargoes and authorised military action.',
   },
   {
     id: 'unhrc', abbr: 'UNHRC', name: 'United Nations Human Rights Council', alt: 'Human Rights',
     type: 'traditional',
-    agendas: [], // SODMUN V agendas: coming soon
+    agendas: [
+      'Evaluating the human rights implications of AI-driven state surveillance, biometric data collection and algorithmic privacy threats in the modern tech landscape',
+      'Evaluating the effectiveness, transparency and accountability of international financial and humanitarian aid in regions of poverty and economic unrest',
+    ],
     about: 'The United Nations Human Rights Council is an intergovernmental body responsible for promoting and protecting human rights globally. Composed of 47 Member States, the Geneva-based council addresses urgent human rights violations, investigates crises through fact-finding missions, and issues recommendations to ensure adherence to fundamental freedoms.',
   },
   {
     id: 'uncsw', abbr: 'UNCSW', name: 'United Nations Commission on the Status of Women', alt: 'Gender Equality',
     type: 'traditional',
-    agendas: [], // SODMUN V agendas: coming soon
+    agendas: [
+      'Mitigating algorithmic bias in generative AI systems and protecting digital identity, voice autonomy and data for women in virtual environments',
+      'Enhancing accountability for gender-based discrimination and harassment across workplaces',
+    ],
     about: 'The United Nations Commission on the Status of Women is the principal global intergovernmental body exclusively dedicated to the promotion of gender equality and the empowerment of women. Established in 1946 as a functional commission of ECOSOC, it shapes global standards, documents women’s realities, and monitors the implementation of the Beijing Declaration and Platform for Action.',
   },
   {
     id: 'iaea', abbr: 'IAEA', name: 'International Atomic Energy Agency', alt: 'Nuclear Energy & Safeguards',
     type: 'traditional', emblem: 'assets/brand/logo.png',
-    agendas: [], // SODMUN V agendas: coming soon
+    agendas: [
+      'Strengthening cybersecurity frameworks to safeguard nuclear facilities against emerging digital threats and cyberattacks',
+      'Reforming the global nuclear non-proliferation framework to address nuclear exceptionalism, unequal safeguards and the right to peaceful nuclear technology',
+    ],
     about: 'The International Atomic Energy Agency is the world’s centre for cooperation in the nuclear field. It works with its Member States to promote the safe, secure and peaceful use of nuclear technology, and uses its safeguards system to verify that nuclear material is not diverted towards weapons.',
   },
   {
     id: 'ccpcj', abbr: 'CCPCJ', name: 'Commission on Crime Prevention and Criminal Justice', alt: 'Criminal Justice',
     type: 'traditional',
-    agendas: [], // SODMUN V agendas: coming soon
+    agendas: [
+      'Prosecution and international judicial cooperation against trafficking for forced criminality in online scam compounds',
+      'Establishing corporate criminal liability for financial institutions and virtual asset service providers that launder the proceeds of organised crime',
+    ],
     about: 'The Commission on Crime Prevention and Criminal Justice is a functional commission of ECOSOC and the principal policymaking body of the United Nations on crime prevention and criminal justice. Established in 1992, it works to improve international action against national and transnational crime while enhancing the fairness and efficiency of criminal justice systems.',
   },
   {
     id: 'ipc', abbr: 'IPC', name: 'International Press Corps', alt: 'Journalism',
     type: 'traditional',
-    agendas: [], // SODMUN V agendas: coming soon
+    agendas: [
+      'Addressing the influence of the media on decision-making in matters of state and public affairs on society',
+    ],
     about: 'The International Press Corps simulates the role of global media during the conference. Instead of representing a country, delegates act as journalists and outlets, covering other committees, reporting on breaking developments in real time, conducting interviews and publishing news coverage.',
   },
   {
     id: 'unodc', abbr: 'UNODC Jr', name: 'United Nations Office on Drugs and Crime', alt: 'Drugs & Crime · Junior',
     type: 'traditional',
-    agendas: [], // SODMUN V agendas: coming soon
+    agendas: [
+      'Addressing the role of artificial intelligence and synthetic digital identities in facilitating transnational fraud, identity theft and organised criminal activity',
+      'Examining the effectiveness and fairness of judicial punishments for drug-related offences while balancing deterrence, rehabilitation and human rights',
+    ],
     about: 'The United Nations Office on Drugs and Crime works to make the world safer from transnational organised crime, drug trafficking, corruption and terrorism. It assists Member States in drafting legislation, strengthening criminal justice systems, and promoting the rule of law to build resilient societies.',
   },
   {
     id: 'unscjr', abbr: 'UNSC Jr', name: 'Security Council Jr', alt: 'Peace & Security · Junior',
     type: 'traditional', emblem: 'assets/committees/unsc.png',
-    agendas: [], // SODMUN V agendas: coming soon
+    agendas: [
+      'Addressing the implications of artificial intelligence on international peace and security',
+      'Regulating the international arms trade to prevent regional conflicts',
+    ],
     about: 'A junior edition of the Security Council for younger and newer delegates. It follows the procedure of the UN Security Council, where 15 members, including five permanent members with veto power, debate threats to international peace and security.',
   },
   {
     id: 'csc', abbr: 'CSC', name: 'Crisis Space Council', alt: 'Space Governance',
     type: 'crisis',
-    agendas: [], // SODMUN V agendas: coming soon
+    agendas: [], classified: true, // revealed at the conference
     about: 'CSC is a crisis committee focused on space governance and international cooperation beyond Earth. Delegates navigate space security, technological competition, and the future of space exploration in a rapidly evolving environment. The committee rewards adaptability, strategic thinking and decisive action under pressure.',
   },
   {
     id: 'twh', abbr: 'TWH', name: 'The White House', alt: 'Executive Cabinet',
     type: 'crisis',
-    agendas: [], // SODMUN V agendas: coming soon
+    agendas: [], classified: true, // revealed at the conference
     about: 'The White House places delegates inside the executive branch of the United States. As senior officials, they advise, manoeuvre and act as domestic and international crises land on the President’s desk.',
   },
   {
     id: 'doomsday', abbr: 'Doomsday', name: 'Doomsday', alt: 'Catastrophe Crisis',
     type: 'crisis', emblem: 'assets/brand/logo.png',
-    agendas: [], // SODMUN V agendas: coming soon
+    agendas: [], classified: true, // revealed at the conference
     about: 'A crisis committee built around a catastrophe in motion. Delegates respond to developments as the scenario unfolds, and the full brief is released with the background guides.',
   },
   {
     id: 'fcc', abbr: 'FCC', name: 'Futuristic Crisis Committee', alt: 'Future Governance',
     type: 'crisis',
-    agendas: [], // SODMUN V agendas: coming soon
+    agendas: [], classified: true, // revealed at the conference
     about: 'FCC is a fast-paced crisis committee set in a rapidly evolving future. Delegates respond to governance breakdowns, technological disruptions and international crises while adapting to constant developments. It emphasises creativity, adaptability and strategic problem-solving under pressure.',
   },
   {
     id: 'fifa', abbr: 'FIFA', name: 'Fédération Internationale de Football Association', alt: 'Football Governance',
     type: 'crisis',
-    agendas: [], // SODMUN V agendas: coming soon
+    agendas: [], classified: true, // revealed at the conference
     about: 'The FIFA committee simulates the global governance of football and the challenges the sport faces internationally. Delegates discuss tournament organisation, financial regulation, ethical controversies and the development of football worldwide, combining sports administration with crisis-oriented debate.',
   },
   {
     id: 'icc', abbr: 'ICC', name: 'International Cricket Council', alt: 'Cricket Governance',
     type: 'special', emblem: 'assets/brand/logo.png',
-    agendas: [], // SODMUN V agendas: coming soon
+    agendas: [], classified: true, // revealed at the conference
     about: 'The International Cricket Council is the global governing body of cricket. It oversees the rules and integrity of the sport, runs international tournaments such as the ICC Cricket World Cup, and works with its member boards to grow the game worldwide.',
   },
   {
     id: 'es', abbr: 'ES', name: 'Entrepreneurship Summit', alt: 'Business Case Competition',
     type: 'special', emblem: 'assets/brand/logo.png',
-    agendas: [], // SODMUN V agendas: coming soon
+    agendas: [], classified: true, // revealed at the conference
     about: 'The Entrepreneurship Summit is a business case competition. Teams analyse a real-world business case, build a strategy and pitch their solution to a panel of judges.',
   },
   {
     id: 'f1', abbr: 'F1', name: 'Formula 1', alt: 'Motorsport Governance',
     type: 'special',
-    agendas: [], // SODMUN V agendas: coming soon
+    agendas: [], classified: true, // revealed at the conference
     about: 'The Formula 1 committee focuses on the governance, politics and commercial side of motorsport. Delegates deal with technical regulations, team rivalries, championship management and crises within the sport, combining strategic negotiation with fast-paced updates.',
   },
   {
     id: 'ukfc', abbr: 'UKFC', name: 'United Kingdom Foreign Court', alt: 'Legal Advocacy',
     type: 'special',
-    agendas: [], // SODMUN V agendas: coming soon
+    agendas: [], classified: true, // revealed at the conference
     about: 'UKFC is a specialised legal committee built around courtroom-style competition and legal reasoning. Delegates participate in teams and argue across criminal, family, tort and corporate law. The focus is analytical thinking, structured argumentation and legal interpretation rather than traditional diplomatic debate, making it ideal for delegates interested in law and advocacy.',
   },
 ];
