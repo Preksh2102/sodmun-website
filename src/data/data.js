@@ -70,15 +70,6 @@ export const COMMITTEES = [
     about: 'The General Assembly Second Committee, also known as the Economic and Financial Committee, is one of the six main committees of the UN General Assembly, comprising all 193 Member States. It is primarily responsible for global economic growth, sustainable development, poverty eradication, macroeconomic policy and international trade.',
   },
   {
-    id: 'ga3', abbr: 'GA3', name: 'The Third General Assembly', alt: 'Social, Humanitarian & Cultural',
-    type: 'traditional', emblem: 'assets/brand/logo.png',
-    agendas: [
-      'Safeguarding indigenous identities against cultural erasure and the commercialisation of indigenous heritage',
-      'Eradicating forced labour, modern-day slavery and human exploitation in global supply chains',
-    ],
-    about: 'The General Assembly Third Committee, known as SOCHUM, addresses social, humanitarian and cultural issues that affect people around the world. Its work spans human rights, the advancement of women, the protection of children, the treatment of refugees and the elimination of racism and discrimination.',
-  },
-  {
     id: 'unsc', abbr: 'UNSC', name: 'United Nations Security Council', alt: 'Peace & Security',
     type: 'traditional',
     agendas: [
@@ -433,7 +424,7 @@ export const SCHEDULE = [
    Paste a form link into `url` to open a role; leave null to show “Opening soon”. */
 export const APPLICATIONS = [
   { id: 'delegate', title: 'Delegate', kicker: 'Individuals', url: 'https://docs.google.com/forms/d/e/1FAIpQLScFsmD8l_F87Whkzq2DhXQZPK1uw1q8DiDt05NXvRKN22TKlg/viewform',
-    text: 'Represent a nation, a character or a newsroom in one of 21 committees. Open to students of every experience level, from first-timers to seasoned Best Delegates.' },
+    text: 'Represent a nation, a character or a newsroom in one of 20 committees. Open to students of every experience level, from first-timers to seasoned Best Delegates.' },
   { id: 'delegation', title: 'School Delegation', kicker: 'Schools & clubs', url: null,
     text: 'Bring your school’s MUN club as a delegation. Faculty advisors get a single point of contact and coordinated committee allocations.' },
   { id: 'admin', title: 'Admin', kicker: 'On the ground', url: null,
