@@ -352,7 +352,15 @@ export const PARTNERS = [
   },
   {
     tier: 'AI Sponsor', name: 'Fulminare', url: 'https://fulmina.re',
-    blurb: 'An AI agent that gets work done: it runs each task on its own cloud machine, working in a real shell, browser and files inside an isolated sandbox.',
+    blurb: 'An AI agent made in Dubai that gets work done on its own cloud computer: it signs into your apps, researches, writes reports, builds decks and sheets, and runs jobs overnight.',
+  },
+  {
+    tier: 'Technology Sponsor', name: 'UFORCE by Unique World Robotics', url: 'https://uforce23400.com',
+    blurb: 'A Dubai FIRST Tech Challenge robotics team founded in 2019. It brings STEM to its community through 100+ outreach events and has competed internationally, from Kazakhstan to Australia.',
+  },
+  {
+    tier: 'Education Sponsor', name: 'Lever Tutoring', url: 'https://levertutoring.com',
+    blurb: 'Helps school students apply to leading universities abroad, especially in the US, with SAT preparation from university tutors, admissions-focused summer and winter schools, and US internships and research projects.',
   },
   {
     tier: 'Food & Wellness Partner', name: 'Nutrible', url: 'https://nutrible.co',
