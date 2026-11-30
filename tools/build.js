@@ -39,7 +39,7 @@ const PAGES = [
   {
     file: 'index.html', path: '/', page: 'home', og: 'home',
     title: 'SODMUN | Summit of Diplomacy Model United Nations, Dubai',
-    desc: 'SODMUN is the largest teen-owned Model United Nations conference in the world: 20 committees and 700+ delegates in Dubai, UAE. Made by MUNers, for MUNers.',
+    desc: 'SODMUN is the largest teen-owned Model United Nations conference in the world: 21 committees and 700+ delegates in Dubai, UAE. Made by MUNers, for MUNers.',
     keywords: 'SODMUN, Model United Nations Dubai, MUN conference UAE, teen-owned MUN, Summit of Diplomacy, MUN Dubai, Model UN conference Middle East',
     dark: true,
   },
@@ -57,8 +57,8 @@ const PAGES = [
   },
   {
     file: 'committees.html', path: '/committees', page: 'committees', og: 'committees', crumb: 'Committees',
-    title: '20 MUN Committees | SODMUN Dubai Model United Nations',
-    desc: 'All 20 SODMUN V committees: UNSC, GA1, GA2, GA3, UNHRC, IAEA and more, crisis committees like The White House, FIFA and Doomsday, plus Formula 1 and the ICC.',
+    title: '21 MUN Committees | SODMUN Dubai Model United Nations',
+    desc: 'All 21 SODMUN V committees: UNSC, GA1, GA2, GA3, UNHRC, IAEA and more, crisis committees like The White House, FIFA and Doomsday, plus Formula 1 and the ICC.',
     keywords: 'MUN committees, UNSC MUN, crisis committee MUN, Model UN committees Dubai, GA1 DISEC, UNHRC, IAEA MUN',
   },
   {
@@ -133,7 +133,7 @@ const FAQ = [
   ['What is SODMUN?', 'SODMUN stands for Summit of Diplomacy Model United Nations. It is a teen-owned Model UN conference in Dubai, United Arab Emirates, run entirely by students, with more than 1,500 delegates across its first three editions.'],
   ['Where and when does SODMUN take place?', 'SODMUN takes place in Dubai, UAE, over three days. SODMUN V runs from 11 to 13 December 2026 at Ambassador International Academy in Al Mankhool, Dubai.'],
   ['Who can take part in SODMUN?', 'Any secondary school student can apply, whether it is your first conference or your fiftieth. Students can apply individually or as a school delegation, and experienced MUNers can apply to chair.'],
-  ['How many committees does SODMUN have?', 'SODMUN V has 20 committees: traditional councils such as the Security Council, GA1, GA2, GA3, UNHRC, IAEA and the International Press Corps; crisis committees such as The White House, FIFA and Doomsday; and specialised committees including Formula 1, the International Cricket Council, the Entrepreneurship Summit and UKFC.'],
+  ['How many committees does SODMUN have?', 'SODMUN V has 21 committees: traditional councils such as the Security Council, GA1, GA2, GA3, UNHRC, IAEA and the International Press Corps; crisis committees such as The White House, FIFA, Doomsday and Harry Potter; and specialised committees including Formula 1, the International Cricket Council, the Entrepreneurship Summit and UKFC.'],
   ['Do I need experience to be a SODMUN delegate?', 'No. Committees are designed for a range of experience levels, and background guides and delegate resources are published before the conference to help first-time delegates prepare.'],
   ['Does SODMUN use a conference platform?', 'Yes. Since SODMUN IV, committees run on SODMUN’s own platform at app.sodmun.com, with delegate chat, bloc messaging for points of information, an AI assistant and a speaking-list timer, so committees run paperless.'],
 ];

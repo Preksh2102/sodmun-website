@@ -180,6 +180,12 @@ export const COMMITTEES = [
     about: 'The FIFA committee simulates the global governance of football and the challenges the sport faces internationally. Delegates discuss tournament organisation, financial regulation, ethical controversies and the development of football worldwide, combining sports administration with crisis-oriented debate.',
   },
   {
+    id: 'harrypotter', abbr: 'Harry Potter', name: 'Harry Potter', alt: 'Magical Crisis',
+    type: 'crisis',
+    agendas: [], classified: true, // revealed at the conference
+    about: 'A crisis committee set in the world of Harry Potter. Delegates take on the roles of witches, wizards and magical officials, responding to a crisis as it unfolds. Expect secret alliances, shifting loyalties and decisions with consequences on both sides of the wand.',
+  },
+  {
     id: 'icc', abbr: 'ICC', name: 'International Cricket Council', alt: 'Cricket Governance',
     type: 'special', emblem: 'assets/brand/logo.png',
     agendas: [], classified: true, // revealed at the conference
@@ -419,7 +425,7 @@ export const SCHEDULE = [
    Paste a form link into `url` to open a role; leave null to show “Opening soon”. */
 export const APPLICATIONS = [
   { id: 'delegate', title: 'Delegate', kicker: 'Individuals', url: 'https://docs.google.com/forms/d/e/1FAIpQLScFsmD8l_F87Whkzq2DhXQZPK1uw1q8DiDt05NXvRKN22TKlg/viewform',
-    text: 'Represent a nation, a character or a newsroom in one of 20 committees. Open to students of every experience level, from first-timers to seasoned Best Delegates.' },
+    text: 'Represent a nation, a character or a newsroom in one of 21 committees. Open to students of every experience level, from first-timers to seasoned Best Delegates.' },
   { id: 'delegation', title: 'School Delegation', kicker: 'Schools & clubs', url: null,
     text: 'Bring your school’s MUN club as a delegation. Faculty advisors get a single point of contact and coordinated committee allocations.' },
   { id: 'admin', title: 'Admin', kicker: 'On the ground', url: null,
