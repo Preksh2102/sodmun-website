@@ -425,6 +425,8 @@ export const SCHEDULE = [
 export const APPLICATIONS = [
   { id: 'delegate', title: 'Delegate', kicker: 'Individuals', url: 'https://docs.google.com/forms/d/e/1FAIpQLScFsmD8l_F87Whkzq2DhXQZPK1uw1q8DiDt05NXvRKN22TKlg/viewform',
     text: 'Represent a nation, a character or a newsroom in one of 20 committees. Open to students of every experience level, from first-timers to seasoned Best Delegates.' },
+  { id: 'chair', title: 'Chair', kicker: 'Executive board', cta: 'Accept your position', url: 'https://docs.google.com/forms/d/e/1FAIpQLSetp6qxct1n90jM1DHnsRc-fmay-ahLd2e-3ucHyoRw0Njifg/viewform',
+    text: 'Selected to chair at SODMUN V? Confirm your place on the executive board through the chair acceptance form.' },
   { id: 'delegation', title: 'School Delegation', kicker: 'Schools & clubs', url: null,
     text: 'Bring your school’s MUN club as a delegation. Faculty advisors get a single point of contact and coordinated committee allocations.' },
   { id: 'admin', title: 'Admin', kicker: 'On the ground', url: null,

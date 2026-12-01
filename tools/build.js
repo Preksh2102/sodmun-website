@@ -307,7 +307,7 @@ const SECTIONS = {
       <div class="role__top"><span class="label label--plain">${esc(r.kicker)}</span><span class="role__status"><i></i>${r.url ? 'Open' : 'Coming soon'}</span></div>
       <h2>${esc(r.title)}</h2>
       <p>${esc(r.text)}</p>
-      ${r.url ? `<a class="btn btn--sm" href="${r.url}" target="_blank" rel="noopener"><span>Apply</span>${ARROW}</a>` : ''}
+      ${r.url ? `<a class="btn btn--sm" href="${r.url}" target="_blank" rel="noopener"><span>${esc(r.cta || 'Apply')}</span>${ARROW}</a>` : ''}
     </article>`).join(''),
 
   faq: () => `
