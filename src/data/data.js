@@ -423,8 +423,8 @@ export const SCHEDULE = [
 /* ---------------- Applications ----------------
    Paste a form link into `url` to open a role; leave null to show “Opening soon”. */
 export const APPLICATIONS = [
-  { id: 'delegate', title: 'Delegate', kicker: 'Individuals', url: 'https://docs.google.com/forms/d/e/1FAIpQLScFsmD8l_F87Whkzq2DhXQZPK1uw1q8DiDt05NXvRKN22TKlg/viewform',
-    text: 'Represent a nation, a character or a newsroom in one of 20 committees. Open to students of every experience level, from first-timers to seasoned Best Delegates.' },
+  { id: 'delegate', title: 'Delegate', kicker: 'Individuals', url: null, closed: true,
+    text: 'Delegate applications for SODMUN V have closed. Already registered? Make sure you’ve submitted your proof of payment to confirm your spot.' },
   { id: 'chair', title: 'Chair', kicker: 'Executive board', cta: 'Accept your position', url: 'https://docs.google.com/forms/d/e/1FAIpQLSetp6qxct1n90jM1DHnsRc-fmay-ahLd2e-3ucHyoRw0Njifg/viewform',
     text: 'Selected to chair at SODMUN V? Confirm your place on the executive board through the chair acceptance form.' },
   { id: 'delegation', title: 'School Delegation', kicker: 'Schools & clubs', url: null,

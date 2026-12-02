@@ -82,7 +82,7 @@ const PAGES = [
   {
     file: 'applications.html', path: '/applications', page: 'applications', og: 'applications', crumb: 'Applications',
     title: 'Register | SODMUN V Delegate Registration',
-    desc: 'Delegate and admin applications for SODMUN V are open, and selected chairs can accept their positions. School delegation registration is coming soon.',
+    desc: 'Delegate applications for SODMUN V have closed. Admin applications are open, selected chairs can accept their positions, and registered delegates can submit proof of payment.',
     keywords: 'MUN registration Dubai, become a MUN delegate, MUN school delegation, MUN admin',
   },
   {
@@ -304,7 +304,7 @@ const SECTIONS = {
 
   roles: () => APPLICATIONS.map((r, i) => `
     <article class="role" data-reveal style="--d:${((i % 3) * 0.06).toFixed(2)}s">
-      <div class="role__top"><span class="label label--plain">${esc(r.kicker)}</span><span class="role__status"><i></i>${r.url ? 'Open' : 'Coming soon'}</span></div>
+      <div class="role__top"><span class="label label--plain">${esc(r.kicker)}</span><span class="role__status"><i></i>${r.closed ? 'Closed' : r.url ? 'Open' : 'Coming soon'}</span></div>
       <h2>${esc(r.title)}</h2>
       <p>${esc(r.text)}</p>
       ${r.url ? `<a class="btn btn--sm" href="${r.url}" target="_blank" rel="noopener"><span>${esc(r.cta || 'Apply')}</span>${ARROW}</a>` : ''}
