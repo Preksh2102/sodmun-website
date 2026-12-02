@@ -82,7 +82,7 @@ const PAGES = [
   {
     file: 'applications.html', path: '/applications', page: 'applications', og: 'applications', crumb: 'Applications',
     title: 'Register | SODMUN V Delegate Registration',
-    desc: 'Delegate registration for SODMUN V is open. School delegation and admin registration are coming soon.',
+    desc: 'Delegate and admin applications for SODMUN V are open, and selected chairs can accept their positions. School delegation registration is coming soon.',
     keywords: 'MUN registration Dubai, become a MUN delegate, MUN school delegation, MUN admin',
   },
   {

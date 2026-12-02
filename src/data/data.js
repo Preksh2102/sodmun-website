@@ -429,6 +429,6 @@ export const APPLICATIONS = [
     text: 'Selected to chair at SODMUN V? Confirm your place on the executive board through the chair acceptance form.' },
   { id: 'delegation', title: 'School Delegation', kicker: 'Schools & clubs', url: null,
     text: 'Bring your school’s MUN club as a delegation. Faculty advisors get a single point of contact and coordinated committee allocations.' },
-  { id: 'admin', title: 'Admin', kicker: 'On the ground', url: null,
+  { id: 'admin', title: 'Admin', kicker: 'On the ground', url: 'https://forms.gle/UNmVDeP76iNa61Ht7',
     text: 'Keep committees running on the day: runners, room support, registration and hospitality. Award-winning admins are recognised too.' },
 ];
