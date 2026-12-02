@@ -425,8 +425,6 @@ export const SCHEDULE = [
 export const APPLICATIONS = [
   { id: 'delegate', title: 'Delegate', kicker: 'Individuals', url: null, closed: true,
     text: 'Delegate applications for SODMUN V have closed. Already registered? Make sure you’ve submitted your proof of payment to confirm your spot.' },
-  { id: 'chair', title: 'Chair', kicker: 'Executive board', cta: 'Accept your position', url: 'https://docs.google.com/forms/d/e/1FAIpQLSetp6qxct1n90jM1DHnsRc-fmay-ahLd2e-3ucHyoRw0Njifg/viewform',
-    text: 'Selected to chair at SODMUN V? Confirm your place on the executive board through the chair acceptance form.' },
   { id: 'delegation', title: 'School Delegation', kicker: 'Schools & clubs', url: null,
     text: 'Bring your school’s MUN club as a delegation. Faculty advisors get a single point of contact and coordinated committee allocations.' },
   { id: 'admin', title: 'Admin', kicker: 'On the ground', url: 'https://forms.gle/UNmVDeP76iNa61Ht7',
