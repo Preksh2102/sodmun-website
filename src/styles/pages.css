@@ -204,3 +204,17 @@
 .pf-video video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 18px; background: #070908; box-shadow: 0 0 0 1px var(--line), 0 40px 120px rgba(0,0,0,.45); }
 .pf-video figcaption { display: flex; justify-content: space-between; gap: 16px; margin-top: 16px; font-size: 13px; color: var(--ink-2); }
 @media (max-width: 700px) { .pf-video video { border-radius: 12px; } }
+
+/* Partner prizes */
+.prizes__head { display: grid; gap: 14px; padding-bottom: clamp(28px, 4vw, 44px); border-bottom: 1px solid var(--line); }
+.prizes__title { font-family: var(--display); font-weight: 400; font-size: clamp(40px, 5vw, 64px); line-height: 1; letter-spacing: -0.01em; }
+.prize { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr); gap: 32px; align-items: center; padding: clamp(32px, 4vw, 48px) 0; border-bottom: 1px solid var(--line); }
+.prize__brand img { display: block; height: auto; max-width: 216px; }
+.prize__word { font-family: var(--sans); font-weight: 500; font-size: clamp(22px, 2.2vw, 30px); letter-spacing: .14em; text-transform: uppercase; color: var(--ink); }
+.prize__name { display: block; font-family: var(--sans); font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #3fbf73; margin-bottom: 14px; }
+.prize ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.prize li { position: relative; padding-left: 26px; font-size: clamp(15px, 1.25vw, 18px); line-height: 1.5; color: var(--ink-2); }
+.prize li::before { content: ''; position: absolute; left: 0; top: .62em; width: 8px; height: 8px; background: #22a457; }
+.prize li strong { color: var(--ink); font-weight: 600; }
+.prize__code { display: inline-block; margin-left: 4px; padding: 1px 12px; border-radius: 3px; background: rgba(34,164,87,.16); color: #3fbf73; font-family: var(--sans); font-weight: 700; letter-spacing: .14em; }
+@media (max-width: 760px) { .prize { grid-template-columns: 1fr; gap: 20px; } }
