@@ -38,7 +38,7 @@ start(() => {
       <span class="label">About the committee</span>
       <p class="cd-about" data-reveal>${esc(c.about)}</p>
       <div class="btn-row" style="margin-top:32px">
-        <a class="btn" href="${SITE.backgroundGuides}" target="_blank" rel="noopener"><span>Background guides</span>${ICON.out}</a>
+        <a class="btn" href="${SITE.backgroundGuides}" target="_blank" rel="noopener"><span>Resources</span>${ICON.out}</a>
         <a class="btn btn--ghost" href="applications.html"><span>Register</span></a>
       </div>
     </div>`;
