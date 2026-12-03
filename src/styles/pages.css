@@ -198,3 +198,9 @@
   .no-phone { display: none; }
 }
 @media (max-width: 700px) { .group__grid { grid-template-columns: 1fr 1fr; } }
+
+/* Platform page */
+.pf-video { margin: 0; }
+.pf-video video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 18px; background: #070908; box-shadow: 0 0 0 1px var(--line), 0 40px 120px rgba(0,0,0,.45); }
+.pf-video figcaption { display: flex; justify-content: space-between; gap: 16px; margin-top: 16px; font-size: 13px; color: var(--ink-2); }
+@media (max-width: 700px) { .pf-video video { border-radius: 12px; } }

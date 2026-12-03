@@ -29,8 +29,10 @@ start(() => {
       <div><dt>Format</dt><dd>${COMMITTEE_TYPES[c.type]}</dd></div>
     </dl>
     <div class="cd-main">
-      <span class="label">${isCrisis ? 'Format' : 'Agendas'}</span>
-      ${isCrisis
+      <span class="label">${c.classified || c.agendas.length === 1 ? 'Agenda' : isCrisis ? 'Format' : 'Agendas'}</span>
+      ${c.classified
+        ? `<p class="cd-crisis" data-reveal>Classified.</p><p class="cd-about" data-reveal style="margin-bottom:32px">${isCrisis ? 'A live crisis committee. The brief is revealed to delegates when the committee convenes.' : 'The agenda is revealed to delegates when the committee convenes.'}</p>`
+        : isCrisis
         ? '<p class="cd-crisis" data-reveal>A live crisis committee. Updates arrive as the committee unfolds, with no fixed agenda.</p>'
         : hasAgendas
           ? `<ol class="agendas">${c.agendas.map((a, k) => `<li data-reveal><span>${String(k + 1).padStart(2, '0')}</span><p>${esc(a)}</p></li>`).join('')}</ol>`

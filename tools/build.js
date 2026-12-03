@@ -58,7 +58,7 @@ const PAGES = [
   {
     file: 'committees.html', path: '/committees', page: 'committees', og: 'committees', crumb: 'Committees',
     title: '20 MUN Committees | SODMUN Dubai Model United Nations',
-    desc: 'All 20 SODMUN V committees: UNSC, GA1, GA2, GA3, UNHRC, IAEA and more, crisis committees like The White House, FIFA and Doomsday, plus Formula 1 and the ICC.',
+    desc: 'All 20 SODMUN V committees: UNSC, GA1, GA2, UNHRC, IAEA and more, crisis committees like The White House, FIFA and Doomsday, plus Formula 1 and the ICC.',
     keywords: 'MUN committees, UNSC MUN, crisis committee MUN, Model UN committees Dubai, GA1 DISEC, UNHRC, IAEA MUN',
   },
   {
@@ -74,9 +74,15 @@ const PAGES = [
     keywords: 'contact SODMUN, MUN Dubai contact, Model United Nations UAE enquiries',
   },
   {
+    file: 'platform.html', path: '/platform', page: 'platform', og: 'home', crumb: 'Platform',
+    title: 'The SODMUN Platform | Committee Chat, E-POI Chits & AI',
+    desc: 'How the SODMUN platform works: committee chat, E-POI chits, resolution uploads and the Soddy AI assistant. Watch the two-minute guide for delegates.',
+    keywords: 'SODMUN platform, MUN app, Model UN chat, MUN points of information, MUN resolution upload, MUN AI assistant',
+  },
+  {
     file: 'applications.html', path: '/applications', page: 'applications', og: 'applications', crumb: 'Applications',
     title: 'Register | SODMUN V Delegate Registration',
-    desc: 'Delegate registration for SODMUN V is open. School delegation and admin registration are coming soon.',
+    desc: 'Deadline extended: SODMUN V delegate registration is open until 4 December 2026. Admin applications are open, and registered delegates can submit proof of payment.',
     keywords: 'MUN registration Dubai, become a MUN delegate, MUN school delegation, MUN admin',
   },
   {
@@ -127,7 +133,7 @@ const FAQ = [
   ['What is SODMUN?', 'SODMUN stands for Summit of Diplomacy Model United Nations. It is a teen-owned Model UN conference in Dubai, United Arab Emirates, run entirely by students, with more than 1,500 delegates across its first three editions.'],
   ['Where and when does SODMUN take place?', 'SODMUN takes place in Dubai, UAE, over three days. SODMUN V runs from 11 to 13 December 2026 at Ambassador International Academy in Al Mankhool, Dubai.'],
   ['Who can take part in SODMUN?', 'Any secondary school student can apply, whether it is your first conference or your fiftieth. Students can apply individually or as a school delegation, and experienced MUNers can apply to chair.'],
-  ['How many committees does SODMUN have?', 'SODMUN V has 20 committees: traditional councils such as the Security Council, GA1, GA2, GA3, UNHRC, IAEA and the International Press Corps; crisis committees such as The White House, FIFA and Doomsday; and specialised committees including Formula 1, the International Cricket Council, the Entrepreneurship Summit and UKFC.'],
+  ['How many committees does SODMUN have?', 'SODMUN V has 20 committees: traditional councils such as the Security Council, GA1, GA2, UNHRC, IAEA and the International Press Corps; crisis committees such as The White House, FIFA, Doomsday and Harry Potter; and specialised committees including Formula 1, the International Cricket Council, the Entrepreneurship Summit and UKFC.'],
   ['Do I need experience to be a SODMUN delegate?', 'No. Committees are designed for a range of experience levels, and background guides and delegate resources are published before the conference to help first-time delegates prepare.'],
   ['Does SODMUN use a conference platform?', 'Yes. Since SODMUN IV, committees run on SODMUN’s own platform at app.sodmun.com, with delegate chat, bloc messaging for points of information, an AI assistant and a speaking-list timer, so committees run paperless.'],
 ];
@@ -298,10 +304,10 @@ const SECTIONS = {
 
   roles: () => APPLICATIONS.map((r, i) => `
     <article class="role" data-reveal style="--d:${((i % 3) * 0.06).toFixed(2)}s">
-      <div class="role__top"><span class="label label--plain">${esc(r.kicker)}</span><span class="role__status"><i></i>${r.url ? 'Open' : 'Coming soon'}</span></div>
+      <div class="role__top"><span class="label label--plain">${esc(r.kicker)}</span><span class="role__status"><i></i>${r.status ? esc(r.status) : r.closed ? 'Closed' : r.url ? 'Open' : 'Coming soon'}</span></div>
       <h2>${esc(r.title)}</h2>
       <p>${esc(r.text)}</p>
-      ${r.url ? `<a class="btn btn--sm" href="${r.url}" target="_blank" rel="noopener"><span>Apply</span>${ARROW}</a>` : ''}
+      ${r.url ? `<a class="btn btn--sm" href="${r.url}" target="_blank" rel="noopener"><span>${esc(r.cta || 'Apply')}</span>${ARROW}</a>` : ''}
     </article>`).join(''),
 
   faq: () => `
